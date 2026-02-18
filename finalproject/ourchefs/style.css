@@ -1,0 +1,444 @@
+/* Unified Restoria CSS for All Sections */
+@import url('https://fonts.googleapis.com/css2?family=Forum&display=swap');
+
+:root {
+  --gold-crayola: hsl(38, 61%, 73%);
+  --quick-silver: hsla(0, 0%, 65%, 1);
+  --eerie-black-1: hsla(210, 4%, 9%, 1);
+  --eerie-black-2: hsla(210, 4%, 11%, 1);
+  --smoky-black-1: hsla(40, 12%, 5%, 1);
+  --smoky-black-2: hsla(30, 8%, 5%, 1);
+  --white: hsla(0, 0%, 100%, 1);
+  --font-forum: 'Forum', serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-forum);
+  background-color: var(--eerie-black-1);
+  color: var(--white);
+  line-height: 1.6;
+}
+
+section {
+  padding: 80px 20px;
+}
+
+
+/* ======================= About Hero ======================= */
+.about-hero {
+  position: relative;
+  height: 75vh; /* أكبر من النص بشوية صغيرين */
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 40px 20px;
+}
+
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.0);
+  z-index: 1;
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.pexels.com/photos/4947388/pexels-photo-4947388.jpeg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.35;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 2rem;
+}
+
+.hero-title {
+  font-size: 4rem;
+  color: var(--gold-crayola);
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: var(--quick-silver);
+  margin-top: 1rem;
+}
+
+.hero-subtitle .highlight {
+  color: var(--gold-crayola);
+}
+
+.decorative-line, .decorative-dot {
+  position: absolute;
+  background-color: var(--gold-crayola);
+}
+
+.decorative-line-1 { top: 20px; left: 20px; width: 50px; height: 2px; }
+.decorative-line-2 { bottom: 20px; right: 20px; width: 50px; height: 2px; }
+.decorative-dot-1, .decorative-dot-2 {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.decorative-dot-1 { top: 30px; right: 30px; }
+.decorative-dot-2 { bottom: 30px; left: 30px; }
+/* ===================== Meet The Chef Section ===================== */
+
+/* === Master Chef Section === */
+.master-chef-section {
+  padding: 60px 20px;
+  background-color: var(--eerie-black-1);
+  color: var(--white);
+  font-family: var(--font-forum);
+}
+
+.section-heading {
+  text-align: center;
+  font-size: 2.4rem;
+  color: var(--gold-crayola);
+  margin-bottom: 50px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.master-chef-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.master-chef-container .chef-image{
+  width: 44% !important;
+}
+
+/* Chef Image on the Left */
+.chef-image img {
+  width: 350px;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Text on the Right */
+.chef-text {
+  max-width: 600px;
+}
+
+.chef-text .chef-title {
+  font-size: 2rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: var(--white);
+}
+
+.chef-text .chef-description {
+  font-size: 2.2rem;
+  color: var(--quick-silver);
+  margin-bottom: 30px;
+  margin-left: 0;
+  line-height: 1.4em;
+}
+
+.chef-button {
+  display: inline-block;
+  padding: 12px 30px;
+  border: 1px solid var(--gold-crayola);
+  color: var(--gold-crayola);
+  text-decoration: none;
+  transition: 0.3s;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.chef-button:hover {
+  background-color: var(--gold-crayola);
+  color: var(--eerie-black-1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .master-chef-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .chef-image img {
+    width: 280px;
+    height: 370px;
+  }
+
+  .chef-title {
+    font-size: 1.6rem;
+  }
+
+  .chef-description {
+    font-size: 1rem;
+  }
+}
+/* team */
+
+
+/* Team Section */
+.team-section {
+    padding: 100px 20px;
+    background-color: var(--eerie-black-1);
+}
+
+.team-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Section Header */
+.team-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.team-subtitle {
+    font-size: 1.2rem;
+    color: var(--gold-crayola);
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.team-title {
+    font-size: 3.5rem;
+    color: var(--white);
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* Team Grid */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Chef Card */
+.chef-card {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.chef-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Chef Image Container */
+.chef-image-container {
+    position: relative;
+    width: 280px; 
+    height: 280px;
+    margin: 0 auto 30px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--gold-crayola);
+}
+
+.chef-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+/* Hover Overlay */
+.hover-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(228, 197, 144, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.chef-image-container:hover .hover-overlay {
+    opacity: 1;
+}
+
+.chef-image-container:hover .chef-image {
+    transform: scale(1.1);
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: var(--white);
+    color: var(--eerie-black-1);
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    transform: translateY(20px);
+    opacity: 0;
+}
+
+.chef-image-container:hover .social-icon {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.social-icon:nth-child(1) { transition-delay: 0.1s; }
+.social-icon:nth-child(2) { transition-delay: 0.2s; }
+.social-icon:nth-child(3) { transition-delay: 0.3s; }
+
+.social-icon:hover {
+    background: var(--eerie-black-1);
+    color: var(--gold-crayola);
+    transform: translateY(-5px) scale(1.1);
+}
+
+/* Chef Info */
+.chef-info {
+    padding: 0 20px;
+}
+
+.chef-name {
+    font-size: 1.8rem;
+    color: var(--white);
+    margin-bottom: 10px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.chef-title {
+    font-size: 1rem;
+    color: var(--quick-silver);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.chef-description {
+    font-size: 1rem;
+    color: var(--quick-silver);
+    line-height: 1.6;
+    max-width: 280px;
+    margin: 0 auto;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .team-section {
+        padding: 60px 15px;
+    }
+    
+    .team-title {
+        font-size: 2.5rem;
+    }
+    
+    .team-subtitle {
+        font-size: 1rem;
+        letter-spacing: 2px;
+    }
+    
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+    
+    .chef-image-container {
+        width: 250px;
+        height: 250px;
+    }
+
+    .chef-image{
+      align-items: center;
+    }
+    
+    .chef-name {
+        font-size: 1.6rem;
+    }
+    
+    .social-icons {
+        gap: 15px;
+    }
+    
+    .social-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .team-section {
+        padding: 40px 10px;
+    }
+    
+    .team-title {
+        font-size: 2rem;
+    }
+    
+    .chef-image-container {
+        width: 220px;
+        height: 220px;
+    }
+    
+    .chef-name {
+        font-size: 1.4rem;
+    }
+    
+    .chef-description {
+        font-size: 0.9rem;
+    }
+}
+
+/* Animation for page load */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.chef-card {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.chef-card:nth-child(1) { animation-delay: 0.1s; }
+.chef-card:nth-child(2) { animation-delay: 0.2s; }
+.chef-card:nth-child(3) { animation-delay: 0.3s; }

@@ -1,0 +1,25 @@
+[09-Jul-2025 20:13:11 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mi.item_name' in 'field list' in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php:45
+Stack trace:
+#0 D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php(45): mysqli_prepare(Object(mysqli), 'SELECT oi.*, mi...')
+#1 {main}
+  thrown in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php on line 45
+[09-Jul-2025 20:13:27 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mi.item_name' in 'field list' in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php:45
+Stack trace:
+#0 D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php(45): mysqli_prepare(Object(mysqli), 'SELECT oi.*, mi...')
+#1 {main}
+  thrown in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php on line 45
+[09-Jul-2025 20:13:28 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mi.item_name' in 'field list' in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php:45
+Stack trace:
+#0 D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php(45): mysqli_prepare(Object(mysqli), 'SELECT oi.*, mi...')
+#1 {main}
+  thrown in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php on line 45
+[09-Jul-2025 20:13:43 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mi.item_name' in 'field list' in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php:45
+Stack trace:
+#0 D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php(45): mysqli_prepare(Object(mysqli), 'SELECT oi.*, mi...')
+#1 {main}
+  thrown in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php on line 45
+[09-Jul-2025 20:17:56 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mi.item_name' in 'field list' in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php:74
+Stack trace:
+#0 D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php(74): mysqli_prepare(Object(mysqli), 'SELECT oi.*, mi...')
+#1 {main}
+  thrown in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\display_order.php on line 74

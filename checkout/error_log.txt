@@ -1,0 +1,5 @@
+[09-Jul-2025 02:48:28 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'restaurant_db.point_transaction' doesn't exist in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\scan_order.php:103
+Stack trace:
+#0 D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\scan_order.php(103): mysqli_prepare(Object(mysqli), 'INSERT INTO poi...')
+#1 {main}
+  thrown in D:\XAMMP\htdocs\Finalproject\restaurantproject\checkout\scan_order.php on line 103

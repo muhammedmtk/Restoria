@@ -1,0 +1,860 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: hsla(210, 4%, 9%, 1);
+    min-height: 100vh;
+    color: hsl(38, 61%, 73%);
+}
+
+/* Header */
+.loyalty-header {
+    background: hsla(210, 4%, 9%, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.back-button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: hsl(38, 61%, 73%);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    color: hsl(38, 61%, 83%);
+    transform: translateX(-5px);
+}
+
+.page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: hsl(38, 61%, 73%);
+}
+
+.user-level {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: hsl(38, 61%, 73%);
+    font-weight: 600;
+}
+
+/* Main container */
+.loyalty-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Points overview */
+.points-overview {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.points-card {
+    background: hsla(210, 4%, 9%, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 1px solid hsl(38, 61%, 73%);
+}
+
+.points-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.points-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: hsla(210, 4%, 9%, 1);
+}
+
+.current-points .points-icon {
+    background: hsl(38, 61%, 73%);
+}
+
+.earned-points .points-icon {
+    background: hsl(38, 61%, 73%);
+}
+
+.redeemed-points .points-icon {
+    background: hsl(38, 61%, 73%);
+}
+
+.next-reward .points-icon {
+    background: hsl(38, 61%, 73%);
+}
+
+.points-info h3 {
+    font-size: 1rem;
+    color: hsl(38, 61%, 73%);
+    margin-bottom: 0.5rem;
+}
+
+.points-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: hsl(38, 61%, 73%);
+    margin-bottom: 0.25rem;
+}
+
+.points-info p {
+    font-size: 0.9rem;
+    color: hsl(38, 61%, 73%);
+}
+
+/* Progress section */
+.progress-section {
+    margin-bottom: 3rem;
+}
+
+.progress-card {
+    background: hsla(210, 4%, 9%, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.progress-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: hsl(38, 61%, 73%);
+}
+
+.level-progress {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background: hsla(210, 4%, 20%, 1);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.progress-fill {
+    height: 100%;
+    background: hsl(38, 61%, 73%);
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: hsl(38, 61%, 73%);
+}
+
+/* Spin wheel section */
+.spin-wheel-section {
+    margin-bottom: 3rem;
+}
+
+.wheel-container {
+    background: hsla(210, 4%, 9%, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: hsl(38, 61%, 73%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.wheel-description {
+    color: hsl(38, 61%, 73%);
+    margin-bottom: 2rem;
+}
+
+.wheel-wrapper {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 2rem;
+}
+
+#wheelCanvas {
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.1s ease;
+}
+
+.wheel-pointer {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2rem;
+    color: hsl(38, 61%, 73%);
+    z-index: 10;
+}
+
+.spin-button {
+    background: hsl(38, 61%, 73%);
+    color: hsla(210, 4%, 9%, 1);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1rem auto;
+}
+
+.spin-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.spin-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.spin-info {
+    color: hsl(38, 61%, 73%);
+}
+
+/* Rewards section */
+.rewards-section {
+    margin-bottom: 3rem;
+}
+
+.rewards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.reward-card {
+    background: hsla(210, 4%, 9%, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 1px solid hsl(38, 61%, 73%);
+}
+
+.reward-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.reward-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: hsl(38, 61%, 73%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    font-size: 2rem;
+    color: hsla(210, 4%, 9%, 1);
+}
+
+.reward-info h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: hsl(38, 61%, 73%);
+}
+
+.reward-info p {
+    color: hsl(38, 61%, 73%);
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.reward-points {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: hsl(38, 61%, 73%);
+    margin-bottom: 1rem;
+}
+
+.redeem-btn {
+    background: hsl(38, 61%, 73%);
+    color: hsla(210, 4%, 9%, 1);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.redeem-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Earn points section */
+.earn-points-section {
+    margin-bottom: 3rem;
+}
+
+.earn-methods-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.earn-method {
+    background: hsla(210, 4%, 9%, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.earn-method:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.method-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: hsl(38, 61%, 73%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: hsla(210, 4%, 9%, 1);
+    flex-shrink: 0;
+}
+
+.method-info {
+    flex: 1;
+}
+
+.method-info h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: hsl(38, 61%, 73%);
+}
+
+.method-info p {
+    color: hsl(38, 61%, 73%);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.method-points {
+    font-weight: 600;
+    color: hsl(38, 61%, 73%);
+}
+
+.earn-btn {
+    background: hsl(38, 61%, 73%);
+    color: hsla(210, 4%, 9%, 1);
+    border: none;
+    padding: 0.75rem 1rem;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+}
+
+.earn-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Activity section */
+.activity-section {
+    margin-bottom: 3rem;
+}
+
+.activity-list {
+    margin-top: 2rem;
+}
+
+.activity-item {
+    background: hsla(210, 4%, 9%, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.activity-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.activity-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: hsla(210, 4%, 9%, 1);
+}
+
+.activity-item.earned .activity-icon {
+    background: hsl(38, 61%, 73%);
+}
+
+.activity-item.redeemed .activity-icon {
+    background: hsl(38, 61%, 73%);
+}
+
+.activity-info {
+    flex: 1;
+}
+
+.activity-info h4 {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+    color: hsl(38, 61%, 73%);
+    text-transform: capitalize;
+}
+
+.activity-info p {
+    color: hsl(38, 61%, 73%);
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+}
+
+.activity-date {
+    font-size: 0.8rem;
+    color: hsl(38, 61%, 73%);
+}
+
+.activity-points {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.activity-item.earned .activity-points {
+    color: hsl(38, 61%, 73%);
+}
+
+.activity-item.redeemed .activity-points {
+    color: hsl(38, 61%, 73%);
+}
+
+/* Modals */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.modal-content {
+    background: hsla(210, 4%, 9%, 1);
+    border-radius: 20px;
+    max-width: 500px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-header {
+    padding: 2rem 2rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid hsl(38, 61%, 73%);
+}
+
+.modal-header h3 {
+    font-size: 1.5rem;
+    color: hsl(38, 61%, 73%);
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: hsl(38, 61%, 73%);
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+    background: hsla(210, 4%, 20%, 1);
+    color: hsl(38, 61%, 83%);
+}
+
+.modal-body {
+    padding: 2rem;
+}
+
+/* Star rating */
+.star-rating {
+    display: flex;
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+.star-rating .fas {
+    font-size: 2rem;
+    color: hsla(210, 4%, 30%, 1);
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.star-rating .fas:hover {
+    color: hsl(38, 61%, 73%);
+}
+
+/* Form elements */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: hsl(38, 61%, 73%);
+}
+
+.form-group textarea,
+.form-group input {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid hsl(38, 61%, 73%);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    background: hsla(210, 4%, 9%, 1);
+    color: hsl(38, 61%, 73%);
+}
+
+.form-group textarea:focus,
+.form-group input:focus {
+    outline: none;
+    border-color: hsl(38, 61%, 83%);
+}
+
+/* Upload area */
+.upload-area {
+    border: 2px dashed hsl(38, 61%, 73%);
+    border-radius: 10px;
+    padding: 3rem 2rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+}
+
+.upload-area:hover {
+    border-color: hsl(38, 61%, 83%);
+    background: hsla(210, 4%, 15%, 1);
+}
+
+.upload-area i {
+    font-size: 3rem;
+    color: hsl(38, 61%, 73%);
+    margin-bottom: 1rem;
+}
+
+/* Buttons */
+.submit-btn,
+.claim-btn {
+    background: hsl(38, 61%, 73%);
+    color: hsla(210, 4%, 9%, 1);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.submit-btn:hover,
+.claim-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Referral code */
+.referral-code {
+    margin: 1.5rem 0;
+}
+
+.code-container {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.code-container input {
+    flex: 1;
+    padding: 1rem;
+    border: 2px solid hsl(38, 61%, 73%);
+    border-radius: 10px;
+    font-family: monospace;
+    font-size: 1.1rem;
+    background: hsla(210, 4%, 9%, 1);
+    color: hsl(38, 61%, 73%);
+}
+
+.copy-btn {
+    background: hsl(38, 61%, 73%);
+    color: hsla(210, 4%, 9%, 1);
+    border: none;
+    padding: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.copy-btn:hover {
+    background: hsl(38, 61%, 83%);
+}
+
+/* Share buttons */
+.share-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.share-btn {
+    flex: 1;
+    padding: 1rem;
+    border: none;
+    border-radius: 10px;
+    color: hsla(210, 4%, 9%, 1);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.share-btn.whatsapp {
+    background: hsl(38, 61%, 73%);
+}
+
+.share-btn.facebook {
+    background: hsl(38, 61%, 73%);
+}
+
+.share-btn.twitter {
+    background: hsl(38, 61%, 73%);
+}
+
+.share-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Success modal */
+.reward-success .success-icon,
+.spin-result .result-icon {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.reward-success .success-icon i,
+.spin-result .result-icon i {
+    font-size: 4rem;
+    color: hsl(38, 61%, 73%);
+}
+
+.reward-code {
+    margin: 1.5rem 0;
+    text-align: center;
+}
+
+.code-display {
+    background: hsla(210, 4%, 15%, 1);
+    border: 2px solid hsl(38, 61%, 73%);
+    border-radius: 10px;
+    padding: 1rem;
+    font-family: monospace;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: hsl(38, 61%, 73%);
+    margin-top: 0.5rem;
+}
+
+.code-instructions {
+    font-size: 0.9rem;
+    color: hsl(38, 61%, 73%);
+    margin-top: 1rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .header-content {
+        padding: 0 1rem;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .page-title {
+        font-size: 1.5rem;
+    }
+    
+    .loyalty-container {
+        padding: 1rem;
+    }
+    
+    .points-overview {
+        grid-template-columns: 1fr;
+    }
+    
+    .points-card {
+        padding: 1.5rem;
+    }
+    
+    .rewards-grid,
+    .earn-methods-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .earn-method {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .share-buttons {
+        flex-direction: column;
+    }
+    
+    .modal {
+        padding: 1rem;
+    }
+    
+    .modal-content {
+        max-height: 95vh;
+    }
+    
+    .modal-header,
+    .modal-body {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .points-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .points-value {
+        font-size: 1.5rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .wheel-wrapper {
+        transform: scale(0.8);
+    }
+    
+    .activity-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}

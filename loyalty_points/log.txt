@@ -1,0 +1,332 @@
+[2025-07-09 00:32:18] Redeem Reward: Starting redemption process
+[2025-07-09 00:32:18] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-09 00:32:18] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-09 00:32:18] Redeem Reward: Current user points: 272
+[2025-07-09 00:32:18] Redeem Reward: Reward query result: {"product_id":1}
+[2025-07-09 00:32:18] Redeem Reward: Product ID: 1
+[2025-07-09 00:32:18] Redeem Reward: Generated redemption code: 18FACA84
+[2025-07-09 00:32:18] Redeem Reward: Points deducted from user
+[2025-07-09 00:32:18] Redeem Reward: Points transaction logged
+[2025-07-09 00:32:18] Redeem Reward: Error: Database error - Unknown column 'used' in 'field list'
+[2025-07-09 00:32:18] Redeem Reward: Redemption process ended
+[2025-07-09 00:32:28] Redeem Reward: Starting redemption process
+[2025-07-09 00:32:28] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-09 00:32:28] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-09 00:32:28] Redeem Reward: Current user points: 272
+[2025-07-09 00:32:28] Redeem Reward: Reward query result: {"product_id":1}
+[2025-07-09 00:32:28] Redeem Reward: Product ID: 1
+[2025-07-09 00:32:28] Redeem Reward: Generated redemption code: 144B525F
+[2025-07-09 00:32:28] Redeem Reward: Points deducted from user
+[2025-07-09 00:32:28] Redeem Reward: Points transaction logged
+[2025-07-09 00:32:28] Redeem Reward: Error: Database error - Unknown column 'used' in 'field list'
+[2025-07-09 00:32:28] Redeem Reward: Redemption process ended
+[2025-07-09 00:35:16] Redeem Reward: Starting redemption process
+[2025-07-09 00:35:16] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-09 00:35:16] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-09 00:35:16] Redeem Reward: Current user points: 272
+[2025-07-09 00:35:16] Redeem Reward: Reward query result: {"product_id":1}
+[2025-07-09 00:35:16] Redeem Reward: Product ID: 1
+[2025-07-09 00:35:16] Redeem Reward: Generated redemption code: 76D91B39
+[2025-07-09 00:35:16] Redeem Reward: Points deducted from user
+[2025-07-09 00:35:16] Redeem Reward: Points transaction logged
+[2025-07-09 00:35:16] Redeem Reward: Error: Database error - Unknown column 'used' in 'field list'
+[2025-07-09 00:35:16] Redeem Reward: Redemption process ended
+[2025-07-09 00:39:11] Redeem Reward: Starting redemption process
+[2025-07-09 00:39:11] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-09 00:39:11] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-09 00:39:11] Redeem Reward: Current user points: 272
+[2025-07-09 00:39:11] Redeem Reward: Reward query result: {"product_id":1}
+[2025-07-09 00:39:11] Redeem Reward: Product ID: 1
+[2025-07-09 00:39:11] Redeem Reward: Generated redemption code: A48E7B42
+[2025-07-09 00:39:11] Redeem Reward: Points deducted from user
+[2025-07-09 00:39:11] Redeem Reward: Points transaction logged
+[2025-07-09 00:39:11] Redeem Reward: Reward redemption logged
+[2025-07-09 00:39:11] Redeem Reward: Updated points: 172
+[2025-07-09 00:39:11] Redeem Reward: Transaction committed
+[2025-07-09 00:39:11] Redeem Reward: Redemption process ended
+[2025-07-09 01:14:19] Redeem Reward: Starting redemption process
+[2025-07-09 01:14:19] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-09 01:14:19] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-09 01:14:19] Redeem Reward: Current user points: 254
+[2025-07-09 01:14:19] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-09 01:14:19] Redeem Reward: Product ID: 101
+[2025-07-09 01:14:19] Redeem Reward: Generated redemption code: 8A23F1D3
+[2025-07-09 01:14:19] Redeem Reward: Points deducted from user
+[2025-07-09 01:14:19] Redeem Reward: Points transaction logged
+[2025-07-09 01:14:19] Redeem Reward: Reward redemption logged
+[2025-07-09 01:14:19] Redeem Reward: Updated points: 154
+[2025-07-09 01:14:19] Redeem Reward: Transaction committed
+[2025-07-09 01:14:19] Redeem Reward: Redemption process ended
+[2025-07-09 01:50:57] Redeem Reward: Starting redemption process
+[2025-07-09 01:50:57] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-09 01:50:57] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-09 01:50:57] Redeem Reward: Current user points: 154
+[2025-07-09 01:50:57] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-09 01:50:57] Redeem Reward: Product ID: 101
+[2025-07-09 01:50:57] Redeem Reward: Generated redemption code: 5AC80A41
+[2025-07-09 01:50:57] Redeem Reward: Points deducted from user
+[2025-07-09 01:50:57] Redeem Reward: Points transaction logged
+[2025-07-09 01:50:57] Redeem Reward: Reward redemption logged
+[2025-07-09 01:50:57] Redeem Reward: Updated points: 54
+[2025-07-09 01:50:57] Redeem Reward: Transaction committed
+[2025-07-09 01:50:57] Redeem Reward: Redemption process ended
+[2025-07-09 01:54:41] Redeem Reward: Starting redemption process
+[2025-07-09 01:54:41] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-09 01:54:41] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-09 01:54:41] Redeem Reward: Current user points: 540
+[2025-07-09 01:54:41] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-09 01:54:41] Redeem Reward: Product ID: 101
+[2025-07-09 01:54:41] Redeem Reward: Generated redemption code: 554F3A00
+[2025-07-09 01:54:41] Redeem Reward: Points deducted from user
+[2025-07-09 01:54:41] Redeem Reward: Points transaction logged
+[2025-07-09 01:54:41] Redeem Reward: Reward redemption logged
+[2025-07-09 01:54:41] Redeem Reward: Updated points: 440
+[2025-07-09 01:54:41] Redeem Reward: Transaction committed
+[2025-07-09 01:54:41] Redeem Reward: Redemption process ended
+[2025-07-09 15:16:37] Redeem Reward: Starting redemption process
+[2025-07-09 15:16:37] Redeem Reward: Input received: {"title":"Free Main Course","points":500}
+[2025-07-09 15:16:37] Redeem Reward: Title: Free Main Course, Points: 500
+[2025-07-09 15:16:37] Redeem Reward: Current user points: 728
+[2025-07-09 15:16:37] Redeem Reward: Reward query result: {"product_id":103}
+[2025-07-09 15:16:37] Redeem Reward: Product ID: 103
+[2025-07-09 15:16:37] Redeem Reward: Generated redemption code: B506B3B9
+[2025-07-09 15:16:37] Redeem Reward: Points deducted from user
+[2025-07-09 15:16:37] Redeem Reward: Points transaction logged
+[2025-07-09 15:16:37] Redeem Reward: Reward redemption logged
+[2025-07-09 15:16:37] Redeem Reward: Updated points: 228
+[2025-07-09 15:16:37] Redeem Reward: Transaction committed
+[2025-07-09 15:16:37] Redeem Reward: Redemption process ended
+[2025-07-09 16:05:37] Redeem Reward: Starting redemption process
+[2025-07-09 16:05:37] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-09 16:05:37] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-09 16:05:37] Redeem Reward: Current user points: 486
+[2025-07-09 16:05:37] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-09 16:05:37] Redeem Reward: Product ID: 101
+[2025-07-09 16:05:37] Redeem Reward: Generated redemption code: 067A8735
+[2025-07-09 16:05:37] Redeem Reward: Points deducted from user
+[2025-07-09 16:05:37] Redeem Reward: Points transaction logged
+[2025-07-09 16:05:37] Redeem Reward: Reward redemption logged
+[2025-07-09 16:05:37] Redeem Reward: Updated points: 386
+[2025-07-09 16:05:37] Redeem Reward: Transaction committed
+[2025-07-09 16:05:37] Redeem Reward: Redemption process ended
+[2025-07-10 00:54:49] Redeem Reward: Starting redemption process
+[2025-07-10 00:54:49] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-10 00:54:49] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-10 00:54:49] Redeem Reward: Current user points: 512
+[2025-07-10 00:54:49] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-10 00:54:49] Redeem Reward: Product ID: 101
+[2025-07-10 00:54:49] Redeem Reward: Generated redemption code: 16436369
+[2025-07-10 00:54:49] Redeem Reward: Points deducted from user
+[2025-07-10 00:54:49] Redeem Reward: Points transaction logged
+[2025-07-10 00:54:49] Redeem Reward: Reward redemption logged
+[2025-07-10 00:54:49] Redeem Reward: Updated points: 412
+[2025-07-10 00:54:49] Redeem Reward: Transaction committed
+[2025-07-10 00:54:49] Redeem Reward: Redemption process ended
+[2025-07-10 00:55:02] Redeem Reward: Starting redemption process
+[2025-07-10 00:55:02] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-10 00:55:02] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-10 00:55:02] Redeem Reward: Current user points: 412
+[2025-07-10 00:55:02] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-10 00:55:02] Redeem Reward: Product ID: 101
+[2025-07-10 00:55:02] Redeem Reward: Generated redemption code: 9B2366FD
+[2025-07-10 00:55:02] Redeem Reward: Points deducted from user
+[2025-07-10 00:55:02] Redeem Reward: Points transaction logged
+[2025-07-10 00:55:02] Redeem Reward: Reward redemption logged
+[2025-07-10 00:55:02] Redeem Reward: Updated points: 312
+[2025-07-10 00:55:02] Redeem Reward: Transaction committed
+[2025-07-10 00:55:02] Redeem Reward: Redemption process ended
+[2025-07-10 00:55:26] Redeem Reward: Starting redemption process
+[2025-07-10 00:55:26] Redeem Reward: Input received: {"title":"Free Appetizer","points":250}
+[2025-07-10 00:55:26] Redeem Reward: Title: Free Appetizer, Points: 250
+[2025-07-10 00:55:26] Redeem Reward: Current user points: 312
+[2025-07-10 00:55:26] Redeem Reward: Reward query result: {"product_id":102}
+[2025-07-10 00:55:26] Redeem Reward: Product ID: 102
+[2025-07-10 00:55:26] Redeem Reward: Generated redemption code: 7AD1C4EA
+[2025-07-10 00:55:26] Redeem Reward: Points deducted from user
+[2025-07-10 00:55:26] Redeem Reward: Points transaction logged
+[2025-07-10 00:55:26] Redeem Reward: Reward redemption logged
+[2025-07-10 00:55:26] Redeem Reward: Updated points: 62
+[2025-07-10 00:55:26] Redeem Reward: Transaction committed
+[2025-07-10 00:55:26] Redeem Reward: Redemption process ended
+[2025-07-10 11:21:59] Redeem Reward: Starting redemption process
+[2025-07-10 11:21:59] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-10 11:21:59] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-10 11:21:59] Redeem Reward: Current user points: 157
+[2025-07-10 11:21:59] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-10 11:21:59] Redeem Reward: Product ID: 101
+[2025-07-10 11:21:59] Redeem Reward: Generated redemption code: B32AB9F3
+[2025-07-10 11:21:59] Redeem Reward: Points deducted from user
+[2025-07-10 11:21:59] Redeem Reward: Points transaction logged
+[2025-07-10 11:21:59] Redeem Reward: Reward redemption logged
+[2025-07-10 11:21:59] Redeem Reward: Updated points: 57
+[2025-07-10 11:21:59] Redeem Reward: Transaction committed
+[2025-07-10 11:21:59] Redeem Reward: Redemption process ended
+[2025-07-11 20:31:26] Redeem Reward: Starting redemption process
+[2025-07-11 20:31:26] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-11 20:31:26] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-11 20:31:26] Redeem Reward: Current user points: 523
+[2025-07-11 20:31:26] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-11 20:31:26] Redeem Reward: Product ID: 101
+[2025-07-11 20:31:26] Redeem Reward: Generated redemption code: 968E260B
+[2025-07-11 20:31:26] Redeem Reward: Points deducted from user
+[2025-07-11 20:31:26] Redeem Reward: Points transaction logged
+[2025-07-11 20:31:26] Redeem Reward: Reward redemption logged
+[2025-07-11 20:31:26] Redeem Reward: Updated points: 423
+[2025-07-11 20:31:26] Redeem Reward: Transaction committed
+[2025-07-11 20:31:26] Redeem Reward: Redemption process ended
+[2025-07-12 23:14:48] Redeem Reward: Starting redemption process
+[2025-07-12 23:14:48] Redeem Reward: Input received: {"title":"Free Appetizer","points":250}
+[2025-07-12 23:14:48] Redeem Reward: Title: Free Appetizer, Points: 250
+[2025-07-12 23:14:48] Redeem Reward: Current user points: 600
+[2025-07-12 23:14:48] Redeem Reward: Reward query result: {"product_id":102}
+[2025-07-12 23:14:48] Redeem Reward: Product ID: 102
+[2025-07-12 23:14:48] Redeem Reward: Generated redemption code: 641400A5
+[2025-07-12 23:14:48] Redeem Reward: Points deducted from user
+[2025-07-12 23:14:48] Redeem Reward: Points transaction logged
+[2025-07-12 23:14:48] Redeem Reward: Reward redemption logged
+[2025-07-12 23:14:48] Redeem Reward: Updated points: 350
+[2025-07-12 23:14:48] Redeem Reward: Transaction committed
+[2025-07-12 23:14:48] Redeem Reward: Redemption process ended
+[2025-07-13 01:24:59] Redeem Reward: Starting redemption process
+[2025-07-13 01:24:59] Redeem Reward: Input received: {"title":"Free Appetizer","points":250}
+[2025-07-13 01:24:59] Redeem Reward: Title: Free Appetizer, Points: 250
+[2025-07-13 01:24:59] Redeem Reward: Current user points: 513
+[2025-07-13 01:24:59] Redeem Reward: Reward query result: {"product_id":102}
+[2025-07-13 01:24:59] Redeem Reward: Product ID: 102
+[2025-07-13 01:24:59] Redeem Reward: Generated redemption code: 16E1DD6B
+[2025-07-13 01:24:59] Redeem Reward: Points deducted from user
+[2025-07-13 01:24:59] Redeem Reward: Points transaction logged
+[2025-07-13 01:24:59] Redeem Reward: Reward redemption logged
+[2025-07-13 01:24:59] Redeem Reward: Updated points: 263
+[2025-07-13 01:24:59] Redeem Reward: Transaction committed
+[2025-07-13 01:24:59] Redeem Reward: Redemption process ended
+[2025-07-13 02:58:04] Redeem Reward: Starting redemption process
+[2025-07-13 02:58:04] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-13 02:58:04] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-13 02:58:04] Redeem Reward: Current user points: 300
+[2025-07-13 02:58:04] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-13 02:58:04] Redeem Reward: Product ID: 101
+[2025-07-13 02:58:04] Redeem Reward: Generated redemption code: 3F802A43
+[2025-07-13 02:58:04] Redeem Reward: Points deducted from user
+[2025-07-13 02:58:04] Redeem Reward: Points transaction logged
+[2025-07-13 02:58:04] Redeem Reward: Reward redemption logged
+[2025-07-13 02:58:04] Redeem Reward: Updated points: 200
+[2025-07-13 02:58:04] Redeem Reward: Transaction committed
+[2025-07-13 02:58:04] Redeem Reward: Redemption process ended
+[2025-07-13 11:14:34] Redeem Reward: Starting redemption process
+[2025-07-13 11:14:34] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-13 11:14:34] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-13 11:14:34] Redeem Reward: Current user points: 172
+[2025-07-13 11:14:34] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-13 11:14:34] Redeem Reward: Product ID: 101
+[2025-07-13 11:14:34] Redeem Reward: Generated redemption code: E99DBB99
+[2025-07-13 11:14:34] Redeem Reward: Points deducted from user
+[2025-07-13 11:14:34] Redeem Reward: Points transaction logged
+[2025-07-13 11:14:34] Redeem Reward: Reward redemption logged
+[2025-07-13 11:14:34] Redeem Reward: Updated points: 72
+[2025-07-13 11:14:34] Redeem Reward: Transaction committed
+[2025-07-13 11:14:34] Redeem Reward: Redemption process ended
+[2025-07-13 12:02:27] Redeem Reward: Starting redemption process
+[2025-07-13 12:02:27] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-13 12:02:27] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-13 12:02:27] Redeem Reward: Current user points: 148
+[2025-07-13 12:02:27] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-13 12:02:27] Redeem Reward: Product ID: 101
+[2025-07-13 12:02:27] Redeem Reward: Generated redemption code: D304BB68
+[2025-07-13 12:02:27] Redeem Reward: Points deducted from user
+[2025-07-13 12:02:27] Redeem Reward: Points transaction logged
+[2025-07-13 12:02:27] Redeem Reward: Reward redemption logged
+[2025-07-13 12:02:27] Redeem Reward: Updated points: 48
+[2025-07-13 12:02:27] Redeem Reward: Transaction committed
+[2025-07-13 12:02:27] Redeem Reward: Redemption process ended
+[2025-07-14 12:00:48] Redeem Reward: Starting redemption process
+[2025-07-14 12:00:48] Redeem Reward: Input received: {"title":"Free Appetizer","points":250}
+[2025-07-14 12:00:48] Redeem Reward: Title: Free Appetizer, Points: 250
+[2025-07-14 12:00:48] Redeem Reward: Current user points: 500
+[2025-07-14 12:00:48] Redeem Reward: Reward query result: {"product_id":102}
+[2025-07-14 12:00:48] Redeem Reward: Product ID: 102
+[2025-07-14 12:00:48] Redeem Reward: Generated redemption code: 6FCA07F3
+[2025-07-14 12:00:48] Redeem Reward: Points deducted from user
+[2025-07-14 12:00:48] Redeem Reward: Points transaction logged
+[2025-07-14 12:00:48] Redeem Reward: Reward redemption logged
+[2025-07-14 12:00:48] Redeem Reward: Updated points: 250
+[2025-07-14 12:00:48] Redeem Reward: Transaction committed
+[2025-07-14 12:00:48] Redeem Reward: Redemption process ended
+[2025-07-14 14:25:40] Redeem Reward: Starting redemption process
+[2025-07-14 14:25:40] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-14 14:25:40] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-14 14:25:40] Redeem Reward: Current user points: 184
+[2025-07-14 14:25:40] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-14 14:25:40] Redeem Reward: Product ID: 101
+[2025-07-14 14:25:40] Redeem Reward: Generated redemption code: 792EF685
+[2025-07-14 14:25:40] Redeem Reward: Points deducted from user
+[2025-07-14 14:25:40] Redeem Reward: Points transaction logged
+[2025-07-14 14:25:40] Redeem Reward: Reward redemption logged
+[2025-07-14 14:25:40] Redeem Reward: Updated points: 84
+[2025-07-14 14:25:40] Redeem Reward: Transaction committed
+[2025-07-14 14:25:40] Redeem Reward: Redemption process ended
+[2025-07-14 14:53:11] Redeem Reward: Starting redemption process
+[2025-07-14 14:53:11] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-14 14:53:11] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-14 14:53:11] Redeem Reward: Current user points: 189
+[2025-07-14 14:53:11] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-14 14:53:11] Redeem Reward: Product ID: 101
+[2025-07-14 14:53:11] Redeem Reward: Generated redemption code: 0C807E0E
+[2025-07-14 14:53:11] Redeem Reward: Points deducted from user
+[2025-07-14 14:53:11] Redeem Reward: Points transaction logged
+[2025-07-14 14:53:11] Redeem Reward: Reward redemption logged
+[2025-07-14 14:53:11] Redeem Reward: Updated points: 89
+[2025-07-14 14:53:11] Redeem Reward: Transaction committed
+[2025-07-14 14:53:11] Redeem Reward: Redemption process ended
+[2025-07-14 15:26:02] Redeem Reward: Starting redemption process
+[2025-07-14 15:26:02] Redeem Reward: Input received: {"title":"Free Coffee","points":100}
+[2025-07-14 15:26:02] Redeem Reward: Title: Free Coffee, Points: 100
+[2025-07-14 15:26:02] Redeem Reward: Current user points: 317
+[2025-07-14 15:26:02] Redeem Reward: Reward query result: {"product_id":101}
+[2025-07-14 15:26:02] Redeem Reward: Product ID: 101
+[2025-07-14 15:26:02] Redeem Reward: Generated redemption code: FD888075
+[2025-07-14 15:26:02] Redeem Reward: Points deducted from user
+[2025-07-14 15:26:02] Redeem Reward: Points transaction logged
+[2025-07-14 15:26:02] Redeem Reward: Reward redemption logged
+[2025-07-14 15:26:02] Redeem Reward: Updated points: 217
+[2025-07-14 15:26:02] Redeem Reward: Transaction committed
+[2025-07-14 15:26:02] Redeem Reward: Redemption process ended
+[2025-07-22 19:30:51] Redeem Reward: Starting redemption process
+[2025-07-22 19:30:51] Redeem Reward: Input received: {"title":"Free Dessert","points":1000}
+[2025-07-22 19:30:51] Redeem Reward: Title: Free Dessert, Points: 1000
+[2025-07-22 19:30:51] Redeem Reward: Current user points: 1355
+[2025-07-22 19:30:51] Redeem Reward: Reward query result: {"product_id":105}
+[2025-07-22 19:30:51] Redeem Reward: Product ID: 105
+[2025-07-22 19:30:51] Redeem Reward: Generated redemption code: FAC10A5B
+[2025-07-22 19:30:51] Redeem Reward: Points deducted from user
+[2025-07-22 19:30:51] Redeem Reward: Points transaction logged
+[2025-07-22 19:30:51] Redeem Reward: Reward redemption logged
+[2025-07-22 19:30:51] Redeem Reward: Updated points: 355
+[2025-07-22 19:30:51] Redeem Reward: Transaction committed
+[2025-07-22 19:30:51] Redeem Reward: Redemption process ended
+[2025-07-28 20:22:40] Redeem Reward: Starting redemption process
+[2025-07-28 20:22:40] Redeem Reward: Input received: {"title":"Free Meal for Two","points":1500}
+[2025-07-28 20:22:40] Redeem Reward: Title: Free Meal for Two, Points: 1500
+[2025-07-28 20:22:40] Redeem Reward: Current user points: 1751
+[2025-07-28 20:22:40] Redeem Reward: Reward query result: {"product_id":106}
+[2025-07-28 20:22:40] Redeem Reward: Product ID: 106
+[2025-07-28 20:22:40] Redeem Reward: Generated redemption code: F9C773C0
+[2025-07-28 20:22:40] Redeem Reward: Points deducted from user
+[2025-07-28 20:22:40] Redeem Reward: Points transaction logged
+[2025-07-28 20:22:40] Redeem Reward: Reward redemption logged
+[2025-07-28 20:22:40] Redeem Reward: Updated points: 251
+[2025-07-28 20:22:40] Redeem Reward: Transaction committed
+[2025-07-28 20:22:40] Redeem Reward: Redemption process ended
+[2025-07-28 20:22:50] Redeem Reward: Starting redemption process
+[2025-07-28 20:22:50] Redeem Reward: Input received: {"title":"restoria reward","points":100}
+[2025-07-28 20:22:50] Redeem Reward: Title: restoria reward, Points: 100
+[2025-07-28 20:22:50] Redeem Reward: Current user points: 251
+[2025-07-28 20:22:50] Redeem Reward: Reward query result: {"product_id":102}
+[2025-07-28 20:22:50] Redeem Reward: Product ID: 102
+[2025-07-28 20:22:50] Redeem Reward: Generated redemption code: 1382A94B
+[2025-07-28 20:22:50] Redeem Reward: Points deducted from user
+[2025-07-28 20:22:50] Redeem Reward: Points transaction logged
+[2025-07-28 20:22:50] Redeem Reward: Reward redemption logged
+[2025-07-28 20:22:50] Redeem Reward: Updated points: 151
+[2025-07-28 20:22:50] Redeem Reward: Transaction committed
+[2025-07-28 20:22:50] Redeem Reward: Redemption process ended

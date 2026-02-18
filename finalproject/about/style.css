@@ -1,0 +1,546 @@
+/* Unified Restoria CSS for All Sections */
+@import url('https://fonts.googleapis.com/css2?family=Forum&display=swap');
+
+:root {
+  --gold-crayola: hsl(38, 61%, 73%);
+  --quick-silver: hsla(0, 0%, 65%, 1);
+  --eerie-black-1: hsla(210, 4%, 9%, 1);
+  --eerie-black-2: hsla(210, 4%, 11%, 1);
+  --smoky-black-1: hsla(40, 12%, 5%, 1);
+  --smoky-black-2: hsla(30, 8%, 5%, 1);
+  --white: hsla(0, 0%, 100%, 1);
+  --font-forum: 'Forum', serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-forum);
+  background-color: var(--eerie-black-1);
+  color: var(--white);
+  line-height: 1.6;
+}
+
+section {
+  padding: 80px 20px;
+}
+
+
+/* ======================= About Hero ======================= */
+.about-hero {
+  position: relative;
+  height: 80vh; /* أكبر من النص بشوية صغيرين */
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 40px 20px;
+}
+
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.0);
+  z-index: 1;
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  background-image: url('media/hero-slider-3.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 1;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 2rem;
+}
+
+.hero-title {
+  font-size: 4rem;
+  color: var(--gold-crayola);
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: var(--quick-silver);
+  margin-top: 1rem;
+}
+
+.hero-subtitle .highlight {
+  color: var(--gold-crayola);
+}
+
+.decorative-line, .decorative-dot {
+  position: absolute;
+  background-color: var(--gold-crayola);
+}
+
+.decorative-line-1 { top: 20px; left: 20px; width: 50px; height: 2px; }
+.decorative-line-2 { bottom: 20px; right: 20px; width: 50px; height: 2px; }
+.decorative-dot-1, .decorative-dot-2 {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.decorative-dot-1 { top: 30px; right: 30px; }
+.decorative-dot-2 { bottom: 30px; left: 30px; }
+
+/* ======================= Our Story ======================= */
+.hero-section {
+  background-color: var(--eerie-black-1);
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-headline {
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  color: var(--white);
+}
+
+.hero-headline .highlight {
+  color: var(--gold-crayola);
+}
+
+.hero-description {
+  font-size: 1.125rem;
+  color: var(--quick-silver);
+  margin: 1rem 0;
+  max-width: 28rem;
+}
+
+.story-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.story-line {
+  width: 2rem;
+  height: 1px;
+  background-color: var(--gold-crayola);
+}
+
+.story-text {
+  font-size: 0.875rem;
+  color: var(--gold-crayola);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.feature-item {
+  display: flex;
+  gap: 1rem;
+}
+
+.feature-icon {
+  width: 3rem;
+  height: 3rem;
+  background-color: var(--eerie-black-2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--gold-crayola);
+}
+
+.feature-content h3 {
+  font-size: 1.125rem;
+  color: var(--gold-crayola);
+  margin-bottom: 0.5rem;
+}
+
+.feature-content p {
+  font-size: 0.875rem;
+  color: var(--quick-silver);
+}
+
+.book-table-btn {
+  padding: 0.75rem 2rem;
+  background: transparent;
+  color: var(--gold-crayola);
+  border: 2px solid var(--gold-crayola);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  margin-top: 2rem;
+  position: relative;
+  overflow: hidden;
+  font-size: 0.875rem;
+}
+
+.book-table-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gold-crayola);
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
+  z-index: -1;
+}
+
+.book-table-btn:hover::before {
+  transform: translateY(0);
+}
+
+.book-table-btn:hover {
+  color: var(--eerie-black-1);
+}
+
+.hero-image-section img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ======================= Why Choose Us ======================= */
+.why-choose-us {
+  background-color: var(--smoky-black-1);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  color: var(--gold-crayola);
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.section-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: var(--white);
+  font-family: var(--font-forum);
+}
+
+.why-choose-us .features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  background-color: var(--smoky-black-2);
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+.image-wrapper {
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.feature-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.4s ease;
+}
+
+.feature-card:hover .feature-image {
+  filter: brightness(1.2) drop-shadow(0 0 10px white);
+}
+
+.feature-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gold-crayola);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.stat-item {
+  margin-bottom: 1rem;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-family: var(--font-forum);
+  color: var(--gold-crayola);
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: var(--quick-silver);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.stat-description {
+  font-size: 0.9rem;
+  color: var(--quick-silver);
+  max-width: 250px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .features-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .image-wrapper {
+    width: 160px;
+    height: 160px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+  }
+
+  .features-grid.why-choose-us {
+    grid-template-columns: 1fr;
+  }
+}
+/* ======================= Our Services ======================= */
+.our-services {
+  background-color: var(--eerie-black-2);
+  padding: 80px 20px;
+}
+
+.our-services .head {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.our-services .service-label {
+  font-size: 14px;
+  color: var(--gold-crayola);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.our-services .main-title {
+  font-size: 3rem;
+  color: var(--white);
+  font-style: italic;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.our-services .services-grid {
+  display: grid;
+  grid-template-columns: 1fr 300px 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  justify-items: center;
+}
+
+.our-services .service-card {
+  max-width: 250px;
+  text-align: center;
+}
+
+.our-services .service-icon {
+  margin-bottom: 20px;
+  background-color: rgba(212, 175, 55, 0.1);
+  border-radius: 50%;
+  padding: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.our-services .service-title {
+  color: var(--gold-crayola);
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.our-services .service-description {
+  font-size: 0.9rem;
+  color: var(--quick-silver);
+  line-height: 1.5;
+}
+
+.our-services .central-image {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  width: 300px;
+  height: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.our-services .central-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .our-services .services-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .our-services .central-image {
+    width: 250px;
+    height: 250px;
+    margin-bottom: 40px;
+  }
+
+  .our-services .main-title {
+    font-size: 2rem;
+  }
+}
+/*  gallery section */
+.gallery-section {
+  background-color: var(--eerie-black-1);
+  padding: 100px 20px;
+}
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.gallery-title {
+  font-size: 3rem;
+  font-style: italic;
+  color: var(--white);
+  margin-top: 20px;
+  font-family: var(--font-forum);
+}
+
+/* ======= service-label (لـ + GALLERY +) ======= */
+.service-label {
+  color: var(--gold-crayola);
+  font-family: var(--font-forum);
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+/* ======= Slider ======= */
+.gallery-slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.gallery-track {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.5s ease-in-out;
+}
+
+.gallery-slide {
+  flex: 0 0 calc(33.333% - 13.33px);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.gallery-slide:hover {
+  transform: scale(1.03);
+}
+
+.gallery-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.slider-arrow {
+  background-color: rgba(212, 175, 55, 0.1); 
+  color: var(--gold-crayola);
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 5;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.gallery-slider:hover .slider-arrow {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.slider-arrow:hover {
+  background-color: rgba(212, 175, 55, 0.3);
+  transform: scale(1.1);
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 768px) {
+  .gallery-slide {
+    flex: 0 0 100%;
+  }
+
+  .gallery-title {
+    font-size: 2rem;
+  }
+
+  .slider-arrow {
+    width: 40px;
+    height: 40px;
+  }
+}
+

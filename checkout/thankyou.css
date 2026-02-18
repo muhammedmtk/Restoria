@@ -1,0 +1,442 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsla(210, 4%, 9%, 1);
+    color: hsl(38, 61%, 73%);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.success-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, hsla(210, 4%, 12%, 0.8), hsla(210, 4%, 15%, 0.8));
+    border-radius: 20px;
+    border: 1px solid hsla(38, 61%, 73%, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.success-icon {
+    color: hsl(142, 76%, 36%);
+    margin-bottom: 20px;
+    animation: scaleIn 0.5s ease-out 0.2s both;
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.success-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, hsl(38, 61%, 73%), hsl(38, 61%, 85%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.success-subtitle {
+    font-size: 1.1rem;
+    opacity: 0.8;
+    font-weight: 400;
+}
+
+.order-card,
+.items-card,
+.total-card,
+.qr-card {
+    background: linear-gradient(135deg, hsla(210, 4%, 12%, 0.6), hsla(210, 4%, 15%, 0.6));
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 24px;
+    border: 1px solid hsla(38, 61%, 73%, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.order-card:hover,
+.items-card:hover,
+.total-card:hover,
+.qr-card:hover {
+    border-color: hsla(38, 61%, 73%, 0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px hsla(210, 4%, 5%, 0.3);
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid hsla(38, 61%, 73%, 0.1);
+}
+
+.order-header h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: hsl(38, 61%, 85%);
+}
+
+.order-number {
+    background: linear-gradient(135deg, hsl(38, 61%, 73%), hsl(38, 61%, 85%));
+    color: hsla(210, 4%, 9%, 1);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.label {
+    font-size: 0.85rem;
+    opacity: 0.7;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: hsl(38, 61%, 85%);
+}
+
+.order-type,
+.payment-method {
+    text-transform: capitalize;
+    background: hsla(38, 61%, 73%, 0.1);
+    padding: 4px 12px;
+    border-radius: 12px;
+    display: inline-block;
+    font-size: 0.9rem;
+}
+
+.estimated-time {
+    color: hsl(142, 76%, 56%);
+    font-weight: 700;
+}
+
+.items-card h3,
+.qr-card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: hsl(38, 61%, 85%);
+}
+
+.items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid hsla(38, 61%, 73%, 0.05);
+    transition: all 0.2s ease;
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.item:hover {
+    background: hsla(38, 61%, 73%, 0.02);
+    border-radius: 8px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.item-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.item-name {
+    font-weight: 500;
+    color: hsl(38, 61%, 85%);
+}
+
+.item-quantity {
+    background: hsla(38, 61%, 73%, 0.1);
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.item-price {
+    font-weight: 600;
+    color: hsl(142, 76%, 56%);
+    font-size: 1.05rem;
+}
+
+.no-items {
+    text-align: center;
+    padding: 40px 20px;
+    opacity: 0.6;
+}
+
+.total-card {
+    background: linear-gradient(135deg, hsl(142, 76%, 36%), hsl(142, 76%, 46%));
+    color: white;
+}
+
+.total-row,
+.points-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+}
+
+.total-row {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    margin-bottom: 12px;
+}
+
+.total-label,
+.points-label {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.total-amount {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.points-earned {
+    font-size: 1.2rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 6px 12px;
+    border-radius: 12px;
+}
+
+.qr-container {
+    text-align: center;
+}
+
+.qr-image {
+    max-width: 200px;
+    height: auto;
+    border-radius: 12px;
+    background: white;
+    padding: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 16px hsla(210, 4%, 5%, 0.2);
+}
+
+.qr-description {
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    min-width: 160px;
+    justify-content: center;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, hsl(38, 61%, 73%), hsl(38, 61%, 85%));
+    color: hsla(210, 4%, 9%, 1);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px hsla(38, 61%, 73%, 0.3);
+    background: linear-gradient(135deg, hsl(38, 61%, 85%), hsl(38, 61%, 90%));
+}
+
+.btn-secondary {
+    background: transparent;
+    color: hsl(38, 61%, 73%);
+    border: 2px solid hsl(38, 61%, 73%);
+}
+
+.btn-secondary:hover {
+    background: hsl(38, 61%, 73%);
+    color: hsla(210, 4%, 9%, 1);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px hsla(38, 61%, 73%, 0.2);
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+    
+    .container {
+        max-width: 100%;
+    }
+    
+    .success-header {
+        padding: 30px 16px;
+        margin-bottom: 24px;
+    }
+    
+    .success-header h1 {
+        font-size: 2rem;
+    }
+    
+    .order-card,
+    .items-card,
+    .total-card,
+    .qr-card {
+        padding: 20px;
+        margin-bottom: 16px;
+    }
+    
+    .order-header {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .item-info {
+        width: 100%;
+    }
+    
+    .total-row,
+    .points-row {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        color: black;
+        padding: 0;
+    }
+    
+    .action-buttons {
+        display: none;
+    }
+    
+    .order-card,
+    .items-card,
+    .total-card,
+    .qr-card {
+        background: white;
+        border: 1px solid #ddd;
+        box-shadow: none;
+        page-break-inside: avoid;
+    }
+    
+    .success-header {
+        background: white;
+        border: 1px solid #ddd;
+    }
+    
+    .success-header h1 {
+        color: black;
+        -webkit-text-fill-color: initial;
+    }
+    
+    .total-card {
+        background: #f8f9fa;
+        color: black;
+    }
+}
+
+.status-value.confirmed {
+  color: #6ee7b7; /* light green */
+  font-weight: bold;
+}
+.status-value.pending {
+  color: #facc15; /* yellow */
+  font-weight: bold;
+}

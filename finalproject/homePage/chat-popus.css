@@ -1,0 +1,250 @@
+/* Chat Popup Styles */
+.chat-popup-container {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 9999;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.chat-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #e7c27b, #d4af37);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(231, 194, 123, 0.3);
+    transition: all 0.3s ease;
+    border: 3px solid #fff;
+    position: relative;
+    animation: pulse 2s infinite;
+}
+
+.chat-icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 25px rgba(231, 194, 123, 0.5);
+}
+
+.chat-icon i {
+    font-size: 24px;
+    color: #0f1115;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(231, 194, 123, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(231, 194, 123, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(231, 194, 123, 0);
+    }
+}
+
+.notification-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #ff4444;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-5px);
+    }
+    60% {
+        transform: translateY(-3px);
+    }
+}
+
+.chat-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 10000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(5px);
+}
+
+.chat-modal.active {
+    display: flex;
+}
+
+.chat-modal-content {
+    background-color: #0f1115;
+    width: 90%;
+    max-width: 500px;
+    height: 80%;
+    max-height: 600px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    border: 2px solid #e7c27b;
+    display: flex;
+    flex-direction: column;
+    animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8) translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.chat-modal-header {
+    background-color: #1a1d23;
+    padding: 20px;
+    border-bottom: 1px solid #e7c27b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-modal-header h3 {
+    color: #e7c27b;
+    margin: 0;
+    font-size: 1.2em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.close-modal {
+    background: none;
+    border: none;
+    color: #e7c27b;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.close-modal:hover {
+    background-color: #e7c27b;
+    color: #0f1115;
+}
+
+.chat-modal-body {
+    flex: 1;
+    overflow: hidden;
+}
+
+.chat-modal-body iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.welcome-message {
+    padding: 20px;
+    background-color: #1a1d23;
+    border-bottom: 1px solid #e7c27b;
+    color: #e7c27b;
+    text-align: center;
+}
+
+.welcome-message p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.welcome-message .greeting {
+    font-weight: bold;
+    color: #e7c27b;
+}
+
+.welcome-message .help-text {
+    opacity: 0.8;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .chat-popup-container {
+        bottom: 15px;
+        left: 15px;
+    }
+    
+    .chat-icon {
+        width: 55px;
+        height: 55px;
+    }
+    
+    .chat-icon i {
+        font-size: 22px;
+    }
+    
+    .chat-modal-content {
+        width: 95%;
+        height: 85%;
+        margin: 10px;
+    }
+    
+    .chat-modal-header {
+        padding: 15px;
+    }
+    
+    .chat-modal-header h3 {
+        font-size: 1.1em;
+    }
+}
+
+/* Tooltip */
+.chat-tooltip {
+    position: absolute;
+    bottom: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #1a1d23;
+    color: #e7c27b;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid #e7c27b;
+}
+
+.chat-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: #e7c27b;
+}
+
+.chat-popup-container:hover .chat-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
